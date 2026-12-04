@@ -219,13 +219,13 @@
 "hip": "COD",
 "hip_name": "Great Lakes",
 "year": 2026,
-"hip_total_eur": 101400000
+"hip_total_eur": 101402966
 },
 {
 "hip": "-HF",
 "hip_name": "Greater Horn of Africa",
 "year": 2026,
-"hip_total_eur": 419500000
+"hip_total_eur": 430073332
 },
 {
 "hip": "-AM",
@@ -261,13 +261,13 @@
 "hip": "-XA",
 "hip_name": "South, East, SE Asia and Pacific",
 "year": 2026,
-"hip_total_eur": 85390555
+"hip_total_eur": 101390555
 },
 {
 "hip": "-SF",
 "hip_name": "Southern Africa and Indian Ocean",
 "year": 2026,
-"hip_total_eur": 36000000
+"hip_total_eur": 41500000
 },
 {
 "hip": "SSC",
@@ -279,7 +279,7 @@
 "hip": "ERC",
 "hip_name": "Strategic Priorities / Enhanced Response Capacity",
 "year": 2026,
-"hip_total_eur": 84930000
+"hip_total_eur": 84830000
 },
 {
 "hip": "SYR",
@@ -303,13 +303,13 @@
 "hip": "-AF",
 "hip_name": "West and Central Africa",
 "year": 2026,
-"hip_total_eur": 276000000
+"hip_total_eur": 282454504
 },
 {
 "hip": "YEM",
 "hip_name": "Yemen",
 "year": 2026,
-"hip_total_eur": 85000000
+"hip_total_eur": 107500000
 },
 {
 "hip": "IRQ",
